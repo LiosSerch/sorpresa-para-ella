@@ -1,0 +1,162 @@
+/* Reset básico para que en todos los celulares se vea igual */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff0f3; /* Rosa muy suave */
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* Evita que la pantalla se mueva */
+}
+
+/* El contenedor que simula la "ventana" */
+.window {
+    display: none; /* Ocultas por defecto */
+    background: white;
+    width: 85%;
+    max-width: 350px;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(255, 77, 109, 0.2);
+    text-align: center;
+    border: 2px solid #ffccd5;
+}
+
+/* Clase que activa la ventana actual */
+.window.active {
+    display: block;
+}
+
+h2 {
+    color: #333;
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    flex: 1;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-si {
+    background: #ff4d6d;
+    color: white;
+}
+
+.btn-no {
+    background: #f8f9fa;
+    color: #adb5bd;
+}
+
+/* Animación simple de latido para el final */
+.heart-beat {
+    animation: heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat {
+    0% { transform: scale(1); }
+    14% { transform: scale(1.1); }
+    28% { transform: scale(1); }
+}
+
+.ticket {
+    background: #ff4d6d;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px dashed white;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+}
+
+.ticket-header {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.movie-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.footer-text {
+    font-size: 0.9rem;
+    color: #888;
+    font-style: italic;
+}
+
+.window-error {
+    background: #f1f1f1 !important; /* Gris claro */
+    border-color: #adb5bd !important;
+}
+
+.footer-text-error {
+    margin-top: 15px;
+    font-family: monospace;
+    font-size: 0.8rem;
+    color: #ff4d6d;
+}
+
+/* Estilo para la ventana de error */
+.window-error {
+    filter: grayscale(0.8); /* Le quita el color para que se vea triste */
+    border: 2px solid #666 !important;
+}
+
+.window-error h2 {
+    color: #555;
+}
+
+/* El ticket de cine */
+.ticket {
+    background: #ff4d6d;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px dashed white;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.btn-youtube {
+    background-color: #FF0000; /* Rojo YouTube */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 250px;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-youtube:active {
+    transform: scale(0.95);
+}

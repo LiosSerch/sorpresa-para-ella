@@ -1,0 +1,95 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="p1" class="window active">
+        <h2>Holiiiiii✨, ¿Puedo hacerte algunas preguntas?</h2>
+        <div class="btn-group">
+            <button class="btn-si" onclick="siguiente('p1', 'p2')">Siii</button>
+            <button class="btn-no" onclick="siguiente('p1', 'p1.1')">Estoy ocupada</button>
+        </div>
+    </div>
+
+    <div id="p1.1" class="window">
+        <h2>Solo te estoy preguntando como estas  😡</h2>
+        <div class="btn-group">
+            <button class="btn-si" onclick="siguiente('p1.1', 'p2')">Bien</button>
+            <button class="btn-no" onclick="siguiente('p1.1', 'p1.2')">Es que en serio estoy ocupada pues</button>
+        </div>
+    </div>
+
+    <div id="p1.2" class="window">
+        <h2>Ya bueno, esta bien, ahi se ve pues, yo que te hice esto con mucho cariño 💔</h2>
+        <div class="btn-group">
+            <button class="btn-si" onclick="siguiente('p1.2', 'p2')">Yaaaa, esta bien, ¿que quieres? 😡</button>
+            <button class="btn-no" onclick="siguiente('p1.2', 'p-triste')">Ya te dije que estoy ocupada 😡</button>
+        </div>
+    </div>
+
+    <div id="p2" class="window">
+        <h2>¿Te gusta ver peliculas?</h2>
+        <div class="btn-group">
+            <button class="btn-si" onclick="siguiente('p2', 'p3')">¡Claro que si!</button>
+            <button class="btn-no" onclick="siguiente('p2', 'p2.1')">No</button>
+        </div>
+    </div>
+
+    <div id="p2.1" class="window">
+        <h2>¿Como es posible que no te guste ver peliculas 🤨?</h2>
+        <div class="btn-group">
+            <button class="btn-si" onclick="siguiente('p2.1', 'p3')">Bueno si me gusta ver peliculas</button>
+            <button class="btn-no" onclick="siguiente('p2.1', 'p2.2')">No me gusta pues</button>
+        </div>
+    </div>
+
+    <div id="p2.2" class="window">
+        <h2>¿Y si te dijera para ir a ver una peli los dos juntos? ❤️</h2>
+        <div class="btn-group">
+            <button class="btn-si" onclick="siguiente('p2.2', 'p3')">Bueno, nose</button>
+            <button class="btn-no" onclick="siguiente('p2.2', 'p-triste')">Lo siento, pero no puedo</button>
+        </div>
+    </div>
+
+    <div id="p3" class="window">
+        <h2>¿Te gustaria salir conmigo a ver una peli el dia 14 de febrero? 🌹</h2>
+        <div class="btn-group">
+            <button class="btn-si" onclick="siguiente('p3', 'p-final')">¡Sí, acepto!</button>
+            <button class="btn-no" onclick="siguiente('p3', 'p-triste')">Lo siento, solo te veo como un amigo</button>
+        </div>
+    </div>
+
+    <div id="p-final" class="window">
+    <div class="icon">🍿</div>
+    <h2>¡Trato hecho!</h2>
+    <p>Este 14 de febrero será especial.</p>
+    
+    <div class="ticket">
+        <div class="ticket-header">Válido solo para ti ❤️</div>
+        <div class="ticket-body">
+            <span class="movie-title">Una Película + Tus Dulces Favoritos</span>
+        </div>
+        <div class="ticket-footer"></div>
+        <button onclick="window.open('https://www.youtube.com/watch?v=SvizVoNjv7A&list=RDSvizVoNjv7A&start_radio=1', '_blank')" class="btn-youtube1">
+        <span>❤️❤️❤️❤️❤️</span>
+        </button>
+    </div>
+
+    <p class="footer-text">Luego te digo la peli que vamos a ver p ✨</p>
+    </div>
+
+    <div id="p-triste" class="window window-error">
+    <div class="icon">😢</div>
+    <h2>Bueno esta bien, talvez en otra ocasion...</h2>
+    
+    <button onclick="window.open('https://www.youtube.com/watch?v=F1Q4_30x9gw&list=RDF1Q4_30x9gw&start_radio=1', '_blank')" class="btn-youtube">
+    <span>😭😭😭😭😭😭</span> 
+</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
